@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?><testrun name="TestMainRunner" project="BMIcalcProj" tests="1" started="1" failures="0" errors="0" ignored="0">
+  <testsuite name="com.bmi.runners.TestMainRunner" time="13.558">
+    <testsuite name="BMI Calculator" time="13.558">
+      <testcase name="Calculate BMI for a person" classname="BMI Calculator" time="13.558"/>
+    </testsuite>
+  </testsuite>
+</testrun>
